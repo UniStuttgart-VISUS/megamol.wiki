@@ -9,23 +9,23 @@ This tutorial assumes that the MegaMol-dev repository is added as the `upstream`
 
 1. Check out the issue branch
 
-        git fetch upstream
-        git checkout --track upstream/issues
+       git fetch upstream
+       git checkout --track upstream/issues
 
 2. Upload your issue
 
-        cp <somepath>/issue10.mmprj issues/
-        git add issues/issue10.mmprj
-        git commit -m "added issue 10"
-        git push upstream issues:issues
+       cp <somepath>/issue10.mmprj issues/
+       git add issues/issue10.mmprj
+       git commit -m "added issue 10"
+       git push upstream issues:issues
 
 ## Pull issue project files into your MegaMol working branch
 If you want to test any issue from the issue branch with your most recent MegaMol build you can simply checkout the issue files as follows.
 
 1. Check out the issue branch (if not done before)
 
-        git fetch upstream
-        git checkout --track upstream/issues
+       git fetch upstream
+       git checkout --track upstream/issues
 
 2. Make sure you are in your MegaMol workin branch
 
@@ -33,7 +33,7 @@ If you want to test any issue from the issue branch with your most recent MegaMo
 
 3. Copy issue files into your branch
 
-        git checkout issues -- issues/issue* && git rm --cached issues/issue*
+       git checkout issues -- issues/issue* && git rm --cached issues/issue*
 
 The `git rm --cached` ensures that the issue files are not added to a possible future commit inside your MegaMol working branch.
 
