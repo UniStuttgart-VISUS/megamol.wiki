@@ -41,7 +41,7 @@ This is a step-by-step tutorial for including old-styled SVN repository plugins 
 
 12. Push the commit to your fork of the MegaMol-dev repository
 
-       git push origin some_repo_plugin:some_repo_plugin
+        git push origin some_repo_plugin:some_repo_plugin
 
 13. Create a pull request inside the GitHub web interface and add the corresponding labels
 
