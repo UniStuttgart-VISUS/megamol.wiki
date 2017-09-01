@@ -35,7 +35,7 @@ This is a step-by-step tutorial for including old-styled SVN repository plugins 
 
        git merge some_repo_files --allow-unrelated-histories --no-commit
 
-10. Get your plugin to work with the rest of MegaMol by editing the `CMakeLists.txt` file (Hint: you can use the `CMakeLists.txt` file from the templace directory as base)
+10. Get your plugin to work with the rest of MegaMol by editing the `CMakeLists.txt` file (Hint: you can use the `CMakeLists.txt` file of the plugin template as base)
 
 11. Commit the working plugin (don't forget any files)
 
