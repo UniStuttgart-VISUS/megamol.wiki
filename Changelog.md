@@ -5,3 +5,12 @@
 * `ParallelCoordinatesRenderer2D`
   * discrete rendering fixed
   * picking and brushing fixed
+* `gui plugin`
+  * `GUIView`
+    * Fixed text input string cropping
+    * Added hotkeys of new camera to hotkey duplicates check
+  * `Transfer Function Editor`
+    * Added value range for texture
+* `cinematic plugin`
+    * Adjusted cinematic plugin hotkeys to new camera to prevent multiple assignemnt
+
