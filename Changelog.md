@@ -2,6 +2,7 @@
 
 ### core
 
+* Moved `FlagStorage` and `FlagCall` from infovis plugin to core
 * Changed `FlagStorage` and `FlagCall` interface and mechanism so that only one using module (or the call) ever owns the Flag data
 * `ArrowRenderer`
   * Added FlagCall support
