@@ -1,18 +1,27 @@
 # Release 1.3.1
+
+### core
+
 * Changed `FlagStorage` and `FlagCall` interface and mechanism so that only one using module (or the call) ever owns the Flag data
 * `ArrowRenderer`
   * Added FlagCall support
 * `ParallelCoordinatesRenderer2D`
   * discrete rendering fixed
   * picking and brushing fixed
+
+-------
+
 ### gui plugin
-------------
+
 * `GUIView`
   * Fixed text input string cropping
    * Added hotkeys of new camera to hotkey duplicates check
 * `Transfer Function Editor`
   * Added value range for texture
+
+--------
+
 ### cinematic plugin
-------------
+
 * Adjusted cinematic plugin hotkeys to new camera to prevent multiple assignemnt
 
