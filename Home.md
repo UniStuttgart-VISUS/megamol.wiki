@@ -1,1 +1,1 @@
-Welcome to the megamol-dev wiki!
+[Changelog](https://github.com/UniStuttgart-VISUS/megamol-dev/wiki/Changelog)
