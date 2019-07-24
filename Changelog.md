@@ -6,6 +6,10 @@
 * Changed `FlagStorage` and `FlagCall` interface and mechanism so that only one using module (or the call) ever owns the Flag data
 * `ArrowRenderer`
   * Added FlagCall support
+
+--------
+### infovis plugin
+
 * `ParallelCoordinatesRenderer2D`
   * discrete rendering fixed
   * picking and brushing fixed
