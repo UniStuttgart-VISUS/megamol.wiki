@@ -30,3 +30,8 @@
 
 * Adjusted cinematic plugin hotkeys to new camera to prevent multiple assignemnt
 
+--------
+
+### protein CUDA plugin
+
+* Now available also on Linux
