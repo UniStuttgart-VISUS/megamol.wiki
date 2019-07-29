@@ -28,10 +28,17 @@
 
 ### cinematic plugin
 
-* Adjusted cinematic plugin hotkeys to new camera to prevent multiple assignemnt
+* Adjusted cinematic plugin hotkeys to new camera to prevent multiple assigment
 
 --------
 
 ### protein CUDA plugin
 
 * Now available also on Linux
+
+--------
+
+### volume plugin
+
+* Added module for writing dat-raw files from `VolumetricDataCalls` (`DatRawWriter`)
+
