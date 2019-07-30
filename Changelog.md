@@ -19,7 +19,6 @@
 ### gui plugin
 
 * `GUIView`
-  * Fixed text input string cropping
    * Added hotkeys of new camera to hotkey duplicates check
 * `Transfer Function Editor`
   * Added value range for texture
