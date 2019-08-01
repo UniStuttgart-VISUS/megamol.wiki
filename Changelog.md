@@ -19,6 +19,8 @@
 ### gui plugin
 
 * `GUIView`
+   * Adapted GUI behaviour like proposed in issue #353
+   * Fixed UTF-8 en-/decoding for serialization to lua file and JSON string
    * Added hotkeys of new camera to hotkey duplicates check
 * `Transfer Function Editor`
   * Added value range for texture
