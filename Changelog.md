@@ -1,5 +1,9 @@
 # Release 1.3.1
 
+### build system
+* Added new function `reqire_external` for easy include of a set of common externals (`CMakeExternals.cmake`)
+
+--------
 ### core
 
 * Moved `FlagStorage` and `FlagCall` from infovis plugin to core
