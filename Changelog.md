@@ -1,7 +1,7 @@
 # Release 1.3.1
 
 ### build system
-* Added new function `reqire_external` for easy include of a set of common externals (`CMakeExternals.cmake`)
+* Added new function `require_external` for easy import of common externals (defined in `CMakeExternals.cmake`)
 
 --------
 ### core
