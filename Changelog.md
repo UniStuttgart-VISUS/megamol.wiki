@@ -10,6 +10,11 @@
 * Changed `FlagStorage` and `FlagCall` interface and mechanism so that only one using module (or the call) ever owns the Flag data
 * `ArrowRenderer`
   * Added FlagCall support
+* Refactored LuaInterpreter based on Patrick's old branch. You can now have many LuaInterpreters! Also, improved registering of functions and constants. Sandboxing might finally be correct even.
+
+--------
+### datatools plugin
+* Added TableManipulator that executes a lua snippet to transform a table
 
 --------
 ### infovis plugin
