@@ -17,6 +17,7 @@
 * `ParallelCoordinatesRenderer2D`
   * discrete rendering fixed
   * picking and brushing fixed
+  * time-awareness
 
 -------
 
