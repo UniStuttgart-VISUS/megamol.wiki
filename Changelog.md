@@ -44,6 +44,15 @@
 
 --------
 
+### protein plugin
+
+* Added module able to extract protein cavities when using multiple MSMS meshes (`MSMSCavityLoader`)
+* Added loader and calls for [CAVER](https://www.caver.cz/) tunnel data (`CaverTunnelResidueLoader`, `TunnelResidueDataCall`)
+* The `PDBLoader` is now able to keep the original atom IDs written in the PDB files
+* Added modules and examples necessary to produce visualizations as shown in the "Molecular Sombreros" paper (`TunnelCutter`, `SombreroWarper`, and `SombreroMeshRenderer`)
+
+--------
+
 ### protein CUDA plugin
 
 * Now available also on Linux
