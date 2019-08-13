@@ -12,6 +12,9 @@
   * Added FlagCall support
 * updated Lua to 5.3.5
 * Refactored LuaInterpreter based on Patrick's old branch. You can now have many LuaInterpreters! Also, improved registering of functions and constants. Sandboxing might finally be correct even.
+* `SphereRenderer`
+  * Added FlagStorage support
+  * Internal code refactoring
 
 --------
 ### datatools plugin
@@ -30,9 +33,10 @@
 ### gui plugin
 
 * `GUIView`
-   * Adapted GUI behaviour like proposed in issue #353
-   * Fixed UTF-8 en-/decoding for serialization to lua file and JSON string
-   * Added hotkeys of new camera to hotkey duplicates check
+  * Adapted GUI behaviour like proposed in issue #353
+  * Fixed UTF-8 en-/decoding for serialization to lua file and JSON string
+  * Added hotkeys of new camera to hotkey duplicates check
+  * Fixed transfer funnction parameter interaction with editor
 * `Transfer Function Editor`
   * Added value range for texture
 
