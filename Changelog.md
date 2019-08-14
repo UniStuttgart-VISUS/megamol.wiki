@@ -14,7 +14,9 @@
 * Refactored LuaInterpreter based on Patrick's old branch. You can now have many LuaInterpreters! Also, improved registering of functions and constants. Sandboxing might finally be correct even.
 * `SphereRenderer`
   * Added FlagStorage support
-  * Internal code refactoring
+  * Unified color usage in shaders
+* `TableToParticles`
+  * Considering radius to bbox size calculation
 
 --------
 ### datatools plugin
