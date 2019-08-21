@@ -21,6 +21,7 @@
 --------
 ### datatools plugin
 * Added TableManipulator that executes a lua snippet to transform a table
+* Fixed bug in the PlyDataSource that did not allow the user to preset the visualized fields
 
 --------
 ### infovis plugin
