@@ -18,6 +18,7 @@
   * Shader and code consolidation
 * `TableToParticles`
   * Considering radius to bbox size calculation
+* New camera parameters are exposed in gui
 
 --------
 ### datatools plugin
