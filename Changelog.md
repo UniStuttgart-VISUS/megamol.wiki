@@ -2,6 +2,7 @@
 
 ### build system
 * Added new function `require_external` for easy import of common externals (defined in `CMakeExternals.cmake`)
+* Added support for Ninja generator
 ### tools
 * Added a convenience script to launch apitrace with megamol to check GL state when entering/leaving debug groups. A convenience define RIG_RENDERCALLS_WITH_DEBUGGROUPS adds debug groups to any Renderer*DModule callbacks.
 --------
