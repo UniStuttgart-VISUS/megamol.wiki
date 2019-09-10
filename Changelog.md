@@ -7,6 +7,9 @@
 * Renamed `USE_MPI` to `ENABLE_MPI`
 ### tools
 * Added a convenience script to launch apitrace with megamol to check GL state when entering/leaving debug groups. A convenience define RIG_RENDERCALLS_WITH_DEBUGGROUPS adds debug groups to any Renderer*DModule callbacks.
+### CI
+* Added continous integration with gcc-9
+* Added continous integration with clang-7
 --------
 ### core
 
