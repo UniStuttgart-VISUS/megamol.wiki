@@ -25,6 +25,10 @@
 * `TableToParticles`
   * Considering radius to bbox size calculation
 * New camera parameters are exposed in gui
+* Fixed assorted camera control weirdness
+* There are now two types of orbital camera manipulators: arcball and turntable (fixed up-axis)
+* Orbital camera manipulators now offer zooming (left mouse) and panning (middle mouse button)
+* Camera input move and angle step are now given in units/degrees per second
 
 --------
 ### datatools plugin
