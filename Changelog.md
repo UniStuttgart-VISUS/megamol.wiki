@@ -5,11 +5,14 @@
 * Added support for Ninja generator
 * Added project variable `ENABLE_CUDA`
 * Renamed `USE_MPI` to `ENABLE_MPI`
+
 ### tools
-* Added a convenience script to launch apitrace with megamol to check GL state when entering/leaving debug groups. A convenience define RIG_RENDERCALLS_WITH_DEBUGGROUPS adds debug groups to any Renderer*DModule callbacks.
+* Added a convenience script `utils/GLStateChecker.py` to launch apitrace with megamol to check GL state when entering/leaving debug groups. A convenience define RIG_RENDERCALLS_WITH_DEBUGGROUPS adds debug groups to any Renderer*DModule callbacks.
+* `btf-peek` for Visual Studio Code also supports snippets referenced by name only (this requires opening the megamol folder so all files are known)
+
 ### CI
-* Added continous integration with gcc-9
-* Added continous integration with clang-7
+* Added continuous integration with gcc-9
+* Added continuous integration with clang-7
 --------
 ### core
 
@@ -81,3 +84,9 @@
 
 * Added module for writing dat-raw files from `VolumetricDataCalls` (`DatRawWriter`)
 
+--------
+
+### configurator
+
+* you can now copy lua snippets of selected items ([CTRL]-[Shift]-[c])
+* slot names are shown when right-dragging connections
