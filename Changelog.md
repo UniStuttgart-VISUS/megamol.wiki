@@ -63,6 +63,7 @@
 ### cinematic plugin
 
 * Adjusted cinematic plugin hotkeys to new camera to prevent multiple assigment
+* Changed keyframe format to JSON
 
 --------
 
