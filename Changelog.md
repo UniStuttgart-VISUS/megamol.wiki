@@ -92,3 +92,8 @@
 
 * you can now copy lua snippets of selected items ([CTRL]-[Shift]-[c])
 * slot names are shown when right-dragging connections
+* (stuff von dominik)
+
+## vtk-m Plugin
+
+* (mehr stuff von dominik)
