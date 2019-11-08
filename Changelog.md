@@ -94,6 +94,11 @@
 * slot names are shown when right-dragging connections
 * (stuff von dominik)
 
-## vtk-m Plugin
+### vtk-m plugin
 
 * (mehr stuff von dominik)
+
+### moldyn plugin
+
+* Added new box-glyph renderer 
+* Added ellipsoid renderer
