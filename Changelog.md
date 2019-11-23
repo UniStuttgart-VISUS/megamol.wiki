@@ -92,13 +92,14 @@
 
 * you can now copy lua snippets of selected items ([CTRL]-[Shift]-[c])
 * slot names are shown when right-dragging connections
-* (stuff von dominik)
+* configurator can now import simple lua project files
+* added various shortcuts
 
 --------
 
 ### vtk-m plugin
 
-* (mehr stuff von dominik)
+* updated to vtkm version 1.5.0
 
 --------
 
