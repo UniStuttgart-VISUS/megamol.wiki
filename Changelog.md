@@ -20,7 +20,7 @@
 * Changed `FlagStorage` and `FlagCall` interface and mechanism so that only one using module (or the call) ever owns the Flag data
 * `ArrowRenderer`
   * Added FlagCall support
-* updated Lua to 5.3.5
+* Updated Lua to 5.3.5
 * Refactored LuaInterpreter based on Patrick's old branch. You can now have many LuaInterpreters! Also, improved registering of functions and constants. Sandboxing might finally be correct even.
 * `SphereRenderer`
   * Added FlagStorage support
@@ -32,6 +32,7 @@
 * There are now two types of orbital camera manipulators: arcball and turntable (fixed up-axis)
 * Orbital camera manipulators now offer zooming (left mouse) and panning (middle mouse button)
 * Camera input move and angle step are now given in units/degrees per second
+* `BoundingBoxRenderer` can render a view cube
 
 --------
 ### datatools plugin
