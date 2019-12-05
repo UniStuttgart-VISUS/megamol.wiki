@@ -58,6 +58,8 @@
   * Added parameter search field 
 * `Transfer Function Editor`
   * Added value range for texture
+* Replaced `WatermarkRenderer` with more extensive `OverlayRenderer`
+  * Provides four different overlay modes (Text, Texture, Parameter Value, Transport Controls Icons)
 
 --------
 
