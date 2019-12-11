@@ -103,7 +103,8 @@
 
 ### vtk-m plugin
 
-* updated to vtkm version 1.5.0
+* New plugin for vtk data
+* vtkmDataSource (reads vtk data) + vtkmDataRenderer (renders the data)
 
 --------
 
