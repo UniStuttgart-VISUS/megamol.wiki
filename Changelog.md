@@ -16,8 +16,11 @@
 --------
 ### core
 
-* Moved `FlagStorage` and `FlagCall` from infovis plugin to core
-* Changed `FlagStorage` and `FlagCall` interface and mechanism so that only one using module (or the call) ever owns the Flag data
+* Selection
+  * Moved `FlagStorage` and `FlagCall` from infovis plugin to core
+  * Changed `FlagStorage` and `FlagCall` interface and mechanism so that only one using module (or the call) ever owns 
+the Flag data
+  * Added FlagStorage_GL for shorter round-trips in GPU-only modules, updated SPLOM, PCP, GlyphRenderer to use that
 * `ArrowRenderer`
   * Added FlagCall support
 * Updated Lua to 5.3.5
