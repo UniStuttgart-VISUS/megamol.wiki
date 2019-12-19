@@ -36,6 +36,8 @@ the Flag data
 * Orbital camera manipulators now offer zooming (left mouse) and panning (middle mouse button)
 * Camera input move and angle step are now given in units/degrees per second
 * `BoundingBoxRenderer` can render a view cube
+* **MMPLD fixes that break compatibility for incorrectly written files with version 1.3**
+
 
 --------
 ### datatools plugin
