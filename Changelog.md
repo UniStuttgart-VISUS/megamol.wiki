@@ -37,7 +37,7 @@ the Flag data
 * Camera input move and angle step are now given in units/degrees per second
 * `BoundingBoxRenderer` can render a view cube
 * **MMPLD fixes that break compatibility for incorrectly written files with version 1.3**
-
+* No specular highlight in sphere shaders
 
 --------
 ### datatools plugin
@@ -117,3 +117,6 @@ the Flag data
 
 * Added new box-glyph renderer 
 * Added ellipsoid renderer
+* Sphere intersection from Raytracing Gems
+* Fixed bug in SSBO allocation
+
