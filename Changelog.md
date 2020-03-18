@@ -65,6 +65,8 @@ the Flag data
   * Added value range for texture
 * Replaced `WatermarkRenderer` with more extensive `OverlayRenderer`
   * Provides four different overlay modes (Text, Texture, Parameter Value, Transport Controls Icons)
+* Added ImGui `configurator`. Configurator can be opened as window from GUI menu. See readme.md of gui plugin.
+* Added gui plugin documentation.
 
 --------
 
