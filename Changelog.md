@@ -56,7 +56,7 @@ the Flag data
 
 ### gui plugin
 
-* `GUIView`
+* `GUIWindows`
   * Adapted GUI behaviour like proposed in issue #353
   * Fixed UTF-8 en-/decoding for serialization to lua file and JSON string
   * Added hotkeys of new camera to hotkey duplicates check
@@ -65,7 +65,8 @@ the Flag data
   * Added value range for texture
 * Replaced `WatermarkRenderer` with more extensive `OverlayRenderer`
   * Provides four different overlay modes (Text, Texture, Parameter Value, Transport Control Icons)
-* Added ImGui `configurator` (prototype). Configurator can be opened as window from GUI menu. See documentation given in Readme of gui plugin.
+* `Configurator`
+  * The new ImGui `Configurator` can be opened as window via GUI menu. See documentation given in Readme of gui plugin for all available features and usage.
 
 --------
 
