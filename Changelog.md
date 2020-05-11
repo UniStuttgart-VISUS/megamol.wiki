@@ -26,7 +26,7 @@ the Flag data
 * Updated Lua to 5.3.5
 * Refactored LuaInterpreter based on Patrick's old branch. You can now have many LuaInterpreters! Also, improved registering of functions and constants. Sandboxing might finally be correct even.
 * `SphereRenderer`
-  * Added FlagStorage support
+  * Added ~~FlagCall~~ FlagCallRead_GL support
   * Shader and code consolidation
 * `TableToParticles`
   * Considering radius to bbox size calculation
