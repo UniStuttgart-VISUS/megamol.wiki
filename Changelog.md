@@ -38,6 +38,9 @@ the Flag data
 * `BoundingBoxRenderer` can render a view cube
 * **MMPLD fixes that break compatibility for incorrectly written files with version 1.3**
 * No specular highlight in sphere shaders
+* Fixed tile setup in View3D_2
+* Extended ParamUpdateListeners to communicate updates as a batch per frame
+  * Includes changes in ParamSlot and Params to support this new functionality without notification spam
 
 --------
 ### datatools plugin
@@ -121,4 +124,5 @@ the Flag data
 * Added ellipsoid renderer
 * Sphere intersection from Raytracing Gems
 * Fixed bug in SSBO allocation
+* Sphere rendering works on AMD GPUs
 
