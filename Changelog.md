@@ -41,6 +41,7 @@ the Flag data
 * Fixed tile setup in View3D_2
 * Extended ParamUpdateListeners to communicate updates as a batch per frame
   * Includes changes in ParamSlot and Params to support this new functionality without notification spam
+* **Spdlog as log backend**
 
 --------
 ### datatools plugin
