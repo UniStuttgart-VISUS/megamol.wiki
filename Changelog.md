@@ -1,10 +1,11 @@
 # Release 1.3.1
 
 ### build system
-* Added new function `require_external` for easy import of common externals (defined in `CMakeExternals.cmake`)
+* Added new function `require_external` for easy import of common externals (defined in `externals/CMakeExternals.cmake`)
 * Added support for Ninja generator
 * Added project variable `ENABLE_CUDA`
 * Renamed `USE_MPI` to `ENABLE_MPI`
+* The default installation path was changed to the `install` subdirectory of the build folder (`${CMAKE_BINARY_DIR}/install`)
 
 ### tools
 * Added a convenience script `utils/GLStateChecker.py` to launch apitrace with megamol to check GL state when entering/leaving debug groups. A convenience define RIG_RENDERCALLS_WITH_DEBUGGROUPS adds debug groups to any Renderer*DModule callbacks.
@@ -12,8 +13,11 @@
 
 ### CI
 * Added continuous integration with gcc-9
-* Added continuous integration with clang-7
+* Added continuous integration with clang-10
+* Support of ninja generator
+
 --------
+
 ### core
 
 * Selection
