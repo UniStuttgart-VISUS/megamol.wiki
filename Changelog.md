@@ -76,6 +76,9 @@ the Flag data
   * Provides four different overlay modes (Text, Texture, Parameter Value, Transport Control Icons)
 * `Configurator`
   * The new ImGui `Configurator` can be opened as window via GUI menu. See documentation given in Readme of gui plugin for all available features and usage.
+* Added '3D Rotation'-Widget for quantitative manipulation of rotation
+  * Change direction of vec3 parameter.
+  * Change rotation via vec4 parameter interpreted as quaternion.
 
 --------
 
