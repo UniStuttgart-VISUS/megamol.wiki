@@ -135,3 +135,8 @@ the Flag data
 * Fixed bug in SSBO allocation
 * Sphere rendering works on AMD GPUs
 
+--------
+
+### thermodyn plugin
+
+* The BoxRenderer now properly reuses already known data to increase the rendering performance
