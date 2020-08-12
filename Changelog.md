@@ -140,3 +140,7 @@ the Flag data
 ### thermodyn plugin
 
 * The BoxRenderer now properly reuses already known data to increase the rendering performance
+
+### OSPRay_plugin
+
+* Added instancing to geometires to apply transformations
