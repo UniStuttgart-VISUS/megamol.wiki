@@ -75,7 +75,9 @@ the Flag data
 * Replaced `WatermarkRenderer` with more extensive `OverlayRenderer`
   * Provides four different overlay modes (Text, Texture, Parameter Value, Transport Control Icons)
 * `Configurator`
-  * The new ImGui `Configurator` can be opened as window via GUI menu. See documentation given in Readme of gui plugin for all available features and usage.
+  * The new ImGui `Configurator` can be opened as window via GUI menu. See documentation given in Readme of gui plugin for all available features 
+and usage.
+  * See also bug and feature tracker #539
 * Added '3D Rotation'-Widget for quantitative manipulation of rotation
   * Change direction of vec3 parameter.
   * Change rotation via vec4 parameter interpreted as quaternion.
@@ -84,7 +86,7 @@ the Flag data
 
 ### cinematic plugin
 
-* Adjusted cinematic plugin hotkeys to new camera to prevent multiple assigment
+* Changed cinematic plugin hotkeys to prevent multiple assigment
 * Changed keyframe format to JSON
 * Added project export into header of rendered png files
 
