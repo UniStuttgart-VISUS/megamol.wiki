@@ -143,6 +143,14 @@ and usage.
 
 * The BoxRenderer now properly reuses already known data to increase the rendering performance
 
+--------
+
 ### OSPRay_plugin
 
 * Added instancing to geometires to apply transformations
+
+--------
+
+### astro plugin
+
+* Added the astro plugin that was used to win the SciVis contest 2019
