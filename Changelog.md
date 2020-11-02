@@ -89,7 +89,7 @@ the Flag data
 
 * Changed cinematic plugin hotkeys to prevent multiple assigment
 * Changed keyframe format to JSON
-* Added project export into header of rendered png files
+* Added project export toheader of rendered png files
 
 --------
 
