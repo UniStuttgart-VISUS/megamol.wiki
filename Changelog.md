@@ -65,6 +65,7 @@ the Flag data
 
 ### gui plugin
 
+* Using ImGui version 1.79
 * `GUIWindows`
   * Adapted GUI behaviour like proposed in issue #353
   * Fixed UTF-8 en-/decoding for serialization to lua file and JSON string
@@ -81,6 +82,7 @@ and usage.
 * Added '3D Rotation'-Widget for quantitative manipulation of rotation
   * Change direction of vec3 parameter.
   * Change rotation via vec4 parameter interpreted as quaternion.
+* Enabled ImGui window docking
 
 --------
 
