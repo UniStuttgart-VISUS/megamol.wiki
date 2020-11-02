@@ -66,6 +66,7 @@ the Flag data
 ### gui plugin
 
 * Using ImGui version 1.79
+* For more details see bug and feature tracker [#539](https://github.com/UniStuttgart-VISUS/megamol/issues/539)
 * `GUIWindows`
   * Adapted GUI behaviour like proposed in issue #353
   * Fixed UTF-8 en-/decoding for serialization to lua file and JSON string
@@ -76,9 +77,7 @@ the Flag data
 * Replaced `WatermarkRenderer` with more extensive `OverlayRenderer`
   * Provides four different overlay modes (Text, Texture, Parameter Value, Transport Control Icons)
 * `Configurator`
-  * The new ImGui `Configurator` can be opened as window via GUI menu. See documentation given in Readme of gui plugin for all available features 
-and usage.
-  * See also bug and feature tracker [#539](https://github.com/UniStuttgart-VISUS/megamol/issues/539)
+  * The new ImGui `Configurator` can be opened as window via GUI menu. See readme of gui plugin for all available features and usage.
 * Added '3D Rotation'-Widget for quantitative manipulation of rotation
   * Change direction of vec3 parameter.
   * Change rotation via vec4 parameter interpreted as quaternion.
