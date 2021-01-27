@@ -48,6 +48,15 @@ the Flag data
 * **Spdlog as log backend**
 
 --------
+### light source handling
+* Different light types split into different structs (instead of single Überstruct)
+* New collection class that stores (shared pointers of) lights of various type in a single container and allows easy retrieval of specific light types
+* CallLight now derived from versioned generic call and transports new light collection
+* AbstractLight updated to robustly handle changes to light chains or withing individual lights
+* Renderers (derived by Renderer3DModule_2) now longer contain a light slot by default. Getting light data and updates from the new collection is more straightfoward, making implementation of lights in individual renderer more agreeable.
+* (So far, only plugins that are enabled on default + OSPRay are updated.)
+
+--------
 ### datatools plugin
 * Added TableManipulator that executes a lua snippet to transform a table
 * Fixed bug in the PlyDataSource that did not allow the user to preset the visualized fields
