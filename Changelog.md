@@ -158,6 +158,7 @@ the Flag data
 ### OSPRay_plugin
 
 * Added instancing to geometires to apply transformations
+* Now supports the OSPRay 2.x API
 
 --------
 
