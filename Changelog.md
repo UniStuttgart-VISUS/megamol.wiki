@@ -47,12 +47,15 @@ the Flag data
   * Includes changes in ParamSlot and Params to support this new functionality without notification spam
 * **Spdlog as log backend**
 * New CallRender3D that just uses GL free functionality
-* CallRender3DGL now derives from CallRender3D
+* ~~CallRender3DGL now derives from CallRender3D~~
 * New View3D that uses CallRender3D (headless)
 * Deleted vislibs camera
 * More changes that split GL and non-GL code
 * RenderUtils calls is now in the core
 * New context renderer that ports generic framebuffers to the screen (ContextToGL)
+* Deleted RenderOutput
+* Deleted deprecated cluster modules
+* Simplified call hierarchy
 
 --------
 ### light source handling
