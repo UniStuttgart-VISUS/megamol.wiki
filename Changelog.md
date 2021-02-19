@@ -97,18 +97,19 @@ the Flag data
   * Provides four different overlay modes (Text, Texture, Parameter Value, Transport Control Icons)
 * `Configurator`
   * The new ImGui `Configurator` can be opened as window via GUI menu. See readme of gui plugin for all available features and usage.
-* Added '3D Rotation'-Widget for quantitative manipulation of rotation
+* `3D Orbital' parameter widget for quantitative manipulation of rotation:
   * Change direction of vec3 parameter.
-  * Change rotation via vec4 parameter interpreted as quaternion.
+  * Change rotation via vec4 parameter which is interpreted as quaternion.
 * Enabled ImGui window docking
+* Pickable view cube widget for selection of default camera views.
 
 --------
 
 ### cinematic plugin
 
-* Changed cinematic plugin hotkeys to prevent multiple assigment
-* Changed keyframe format to JSON
-* Added project export toheader of rendered png files
+* Changed keyframe format to JSON.
+* Changed cinematic plugin hotkeys to prevent multiple assigment.
+* Export project to header of rendered png files.
 
 --------
 
