@@ -103,6 +103,7 @@ the Flag data
 * Enabled ImGui window docking (save,load via GUI state)
 * Pickable view cube widget for selection of default camera views.
 * GUI settings (scale,visibility,state) via LUA commands
+* Allow to switch running graph (choose from loaded projects in configurator)
 
 --------
 
