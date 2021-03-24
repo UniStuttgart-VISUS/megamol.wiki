@@ -100,8 +100,9 @@ the Flag data
 * `3D Orbital' parameter widget for quantitative manipulation of rotation:
   * Change direction of vec3 parameter.
   * Change rotation via vec4 parameter which is interpreted as quaternion.
-* Enabled ImGui window docking
+* Enabled ImGui window docking (save,load via GUI state)
 * Pickable view cube widget for selection of default camera views.
+* GUI settings (scale,visibility,state) via LUA commands
 
 --------
 
