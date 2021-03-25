@@ -84,7 +84,7 @@ the Flag data
 
 ### gui plugin
 
-* Using ImGui version 1.79
+* Using ImGui version 1.82 (docking branch)
 * For more details see bug and feature tracker [#539](https://github.com/UniStuttgart-VISUS/megamol/issues/539)
 * `GUIWindows`
   * Adapted GUI behaviour like proposed in issue #353
@@ -112,6 +112,7 @@ the Flag data
 * Changed keyframe format to JSON.
 * Changed cinematic plugin hotkeys to prevent multiple assigment.
 * Export project to header of rendered png files.
+* ImGui window for cinematic hotkeys
 
 --------
 
