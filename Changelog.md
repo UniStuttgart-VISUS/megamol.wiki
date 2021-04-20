@@ -104,14 +104,15 @@ the Flag data
 * Pickable view cube widget for selection of default camera views.
 * GUI settings (scale,visibility,state) via LUA commands
 * Allow to switch running graph (choose from loaded projects in configurator)
+* Log messages can be pushed to GUI pop-up via string tags.
 
 --------
 
 ### cinematic plugin
 
 * Changed keyframe format to JSON.
-* Changed cinematic plugin hotkeys to prevent multiple assigment.
-* Export project to header of rendered png files.
+* Changed cinematic plugin hotkeys to prevent multiple assignment.
+* Export project to header of rendered PNG files.
 * ImGui window for cinematic hotkeys
 
 --------
@@ -137,7 +138,7 @@ the Flag data
 
 --------
 
-### configurator
+### configurator - DEPRECATED
 
 * you can now copy lua snippets of selected items ([CTRL]-[Shift]-[c])
 * slot names are shown when right-dragging connections
