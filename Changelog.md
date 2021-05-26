@@ -10,6 +10,7 @@
 * plugin system refactored
 
 ### tools
+* Delete old configurator
 * Added a convenience script `utils/GLStateChecker.py` to launch apitrace with megamol to check GL state when entering/leaving debug groups. A convenience define RIG_RENDERCALLS_WITH_DEBUGGROUPS adds debug groups to any Renderer*DModule callbacks.
 * `btf-peek` for Visual Studio Code also supports snippets referenced by name only (this requires opening the megamol folder so all files are known)
 
