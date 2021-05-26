@@ -6,6 +6,8 @@
 * Added project variable `ENABLE_CUDA`
 * Renamed `USE_MPI` to `ENABLE_MPI`
 * The default installation path was changed to the `install` subdirectory of the build folder (`${CMAKE_BINARY_DIR}/install`)
+* static build of all plugins and externals
+* plugin system refactored
 
 ### tools
 * Added a convenience script `utils/GLStateChecker.py` to launch apitrace with megamol to check GL state when entering/leaving debug groups. A convenience define RIG_RENDERCALLS_WITH_DEBUGGROUPS adds debug groups to any Renderer*DModule callbacks.
