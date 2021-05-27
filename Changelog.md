@@ -108,6 +108,7 @@ the Flag data
 * GUI settings (scale,visibility,state) via LUA commands
 * Allow to switch running graph (choose from loaded projects in configurator)
 * Log messages can be pushed to GUI pop-up via string tags.
+* GUI windows, popups and notification can easily be registered by frontend services.
 
 --------
 
