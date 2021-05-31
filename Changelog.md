@@ -184,3 +184,9 @@ the Flag data
 ### astro plugin
 
 * Added the astro plugin that was used to win the SciVis contest 2019
+
+--------
+
+### adios plugin
+
+* adios_plugin now understands attributes, added ls1 particle format
